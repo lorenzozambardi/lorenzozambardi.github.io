@@ -1176,6 +1176,22 @@ footer {
   transition: opacity 0.2s ease 0s;
 }
 
+@media (min-width: 769px) {
+  .bottom-bar .social-icons {
+    gap: 2.25rem;
+  }
+
+  .bottom-bar .social-icons a svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  .bottom-bar .lang-toggle-btn {
+    width: 38px;
+    height: 38px;
+  }
+}
+
 /* Custom Cursor */
 @media (min-width: 769px) and (pointer: fine) {
   body.has-mouse,
