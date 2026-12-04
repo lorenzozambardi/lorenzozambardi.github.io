@@ -1176,37 +1176,35 @@ footer {
   transition: opacity 0.2s ease 0s;
 }
 
+.overlay-link-wave {
+  display: none;
+}
+
 @media (min-width: 769px) {
   .overlay-link {
     position: relative;
     display: inline-block;
-    transition:
-      color 0.3s ease,
-      opacity 0.3s ease;
   }
 
-  .overlay-link::after {
-    content: "";
+  .overlay-link-wave {
+    display: block;
     position: absolute;
-    left: -3%;
-    top: 52%;
-    width: 106%;
-    height: 4px;
-    background-color: var(--text-primary);
-    transform: translateY(-50%) scaleX(0);
-    transform-origin: right center;
-    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 26px;
+    transform: translateY(-50%);
     pointer-events: none;
   }
 
-  .overlay-link:hover {
-    color: var(--text-secondary);
-    opacity: 0.65;
+  .overlay-link-wave path {
+    stroke-dasharray: 434;
+    stroke-dashoffset: 434;
+    transition: stroke-dashoffset 0.55s cubic-bezier(0.65, 0.05, 0, 1);
   }
 
-  .overlay-link:hover::after {
-    transform: translateY(-50%) scaleX(1);
-    transform-origin: left center;
+  .overlay-link:hover .overlay-link-wave path {
+    stroke-dashoffset: 0;
   }
 
   .bottom-bar .social-icons {
