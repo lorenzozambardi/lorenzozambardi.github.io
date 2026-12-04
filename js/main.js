@@ -107,13 +107,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const menuBtn = document.getElementById("menu-btn");
   const menuOverlay = document.getElementById("menu-overlay");
   const overlayLinks = document.querySelectorAll(".overlay-link");
-  const navbar = document.querySelector(".navbar");
 
   function toggleMenu() {
     const isOpening = !menuOverlay.classList.contains("active");
     menuOverlay.classList.toggle("active");
     menuBtn.classList.toggle("active");
-    navbar.classList.toggle("menu-open");
 
     if (isOpening) {
       document.body.style.overflow = "hidden";
@@ -127,12 +125,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     overlayLinks.forEach((link) => {
       link.addEventListener("click", toggleMenu);
-    });
-
-    window.addEventListener("resize", () => {
-      if (window.innerWidth > 768 && menuOverlay.classList.contains("active")) {
-        toggleMenu();
-      }
     });
   }
 
@@ -159,12 +151,8 @@ document.addEventListener("DOMContentLoaded", () => {
       } else {
         const targetEl = document.querySelector(targetId);
         if (targetEl) {
-          const navbar = document.querySelector(".navbar");
-          const navOffset = navbar ? navbar.offsetHeight + 20 : 80;
           targetScrollTop =
-            targetEl.getBoundingClientRect().top +
-            window.pageYOffset -
-            navOffset;
+            targetEl.getBoundingClientRect().top + window.pageYOffset - 20;
         }
       }
 

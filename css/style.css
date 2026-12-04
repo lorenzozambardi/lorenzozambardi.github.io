@@ -118,50 +118,14 @@ body {
 }
 
 /* Navigation */
-.navbar {
-  position: fixed;
-  top: 0;
-  width: 100%;
-  z-index: 2010;
-  background: rgba(0, 0, 0, 0.2);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: none;
-  padding: 1rem 0;
-  transition: background 0.3s ease;
-}
-
-.navbar.menu-open {
-  background: transparent;
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
-}
-
-.navbar.menu-open .nav-links {
-  opacity: 0;
-  pointer-events: none;
-}
-
-.nav-container {
-  max-width: 100%;
-  margin: 0 auto;
-  padding: 0 4vw;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.nav-right {
-  display: flex;
-  align-items: center;
-  gap: 1.5rem;
-}
-
 .hamburger-btn {
+  position: fixed;
+  top: 1.5rem;
+  right: 4vw;
   background: none;
   border: none;
   cursor: pointer;
-  display: none;
+  display: flex;
   flex-direction: column;
   justify-content: space-between;
   width: 32px;
@@ -969,27 +933,6 @@ footer {
 .lang-fade-overlay.active {
   opacity: 1;
   pointer-events: all;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-  .nav-links {
-    display: none;
-  }
-
-  .hamburger-btn {
-    display: flex;
-  }
-
-  .navbar .lang-toggle-btn {
-    display: none !important;
-  }
-}
-
-@media (min-width: 769px) {
-  .menu-overlay {
-    display: none !important;
-  }
 }
 
 /* Menu Overlay */
