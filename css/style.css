@@ -1244,6 +1244,17 @@ footer {
     0 0 24px rgba(255, 255, 255, 0.6);
 }
 
+.about-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  margin-bottom: 1rem;
+  display: block;
+}
+
 /* Mobile & Tablet Responsive Adjustments */
 @media (max-width: 768px) {
   html {
